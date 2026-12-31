@@ -3,8 +3,8 @@ using namespace std;
 
 int main() {
     int t;
-    cin>>t;
-    while(t--){
+    cin >> t;
+    while (t--) {
         int n;
         cin >> n;
         vector<int> a(n);
@@ -18,7 +18,7 @@ int main() {
             }
         }
         if (allSame) {
-            cout << a[0]*n << "\n";
+            cout << a[0] * n << "\n";
             continue;
         }
         // 2. Check strictly decreasing

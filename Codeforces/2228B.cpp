@@ -9,8 +9,10 @@ int main() {
         cin >> n >> x1 >> x2 >> k;
         long long x = abs(x1 - x2);
         int ans = min(x, n - x);
-        if(n<4) cout<<ans<<"\n";
-        else cout<<ans+k<<"\n";
+        if (n < 4)
+            cout << ans << "\n";
+        else
+            cout << ans + k << "\n";
     }
     return 0;
 }

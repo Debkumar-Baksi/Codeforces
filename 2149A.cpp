@@ -1,22 +1,23 @@
-#include<bits/stdc++.h>
+#include <bits/stdc++.h>
 using namespace std;
-int main(){
-
+int main() {
     int t;
-    cin>>t;
-    while(t--){
+    cin >> t;
+    while (t--) {
         int n;
-        cin>>n;
-        int zeros=0,neg=0;
-        for (int i=0;i<n;i++){
+        cin >> n;
+        int zeros = 0, neg = 0;
+        for (int i = 0; i < n; i++) {
             int x;
-            cin>>x;
-            if (x==0) zeros++;
-            else if(x==-1) neg++;
+            cin >> x;
+            if (x == 0)
+                zeros++;
+            else if (x == -1)
+                neg++;
         }
-        int ops=zeros;
-        if(neg%2==1) ops+=2;
-        cout<<ops<<"\n";
+        int ops = zeros;
+        if (neg % 2 == 1) ops += 2;
+        cout << ops << "\n";
     }
     return 0;
 }

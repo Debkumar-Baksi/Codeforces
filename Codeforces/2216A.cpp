@@ -41,7 +41,7 @@ int main() {
                 c[b[i]]++;
 
                 if (b[i] <= k) {
-                    done = false; // Still courses to move
+                    done = false;  // Still courses to move
                 }
             }
 
@@ -50,8 +50,8 @@ int main() {
             // Find the first course we can validly move up
             for (int i = 1; i <= n; i++) {
                 if (b[i] <= k && c[b[i] + 1] < a[b[i] + 1]) {
-                    b[i]++;          // Move course up
-                    ops.push_back(i); // Record operation
+                    b[i]++;            // Move course up
+                    ops.push_back(i);  // Record operation
                     break;
                 }
             }

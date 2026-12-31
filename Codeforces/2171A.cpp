@@ -13,18 +13,19 @@ num   o/p
 
 */
 
-#include<bits/stdc++.h>
+#include <bits/stdc++.h>
 using namespace std;
-int main(){
+int main() {
     int t;
-    cin>>t;
-    while(t--){
+    cin >> t;
+    while (t--) {
         int num;
-        cin>>num;
-        if(num%2!=0) cout<<0<<"\n";
-        else{
-        int result = (num / 4) + 1;
-        cout<<result<<endl;
+        cin >> num;
+        if (num % 2 != 0)
+            cout << 0 << "\n";
+        else {
+            int result = (num / 4) + 1;
+            cout << result << endl;
         }
     }
     return 0;

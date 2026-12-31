@@ -1,21 +1,20 @@
-#include<bits/stdc++.h>
+#include <bits/stdc++.h>
 using namespace std;
-int main(){
-
+int main() {
     int t;
-    cin>>t;
+    cin >> t;
     vector<int> sure(3);
-    int total=0;
-    while(t--){
-        for(int i=0;i<3;i++){
-            cin>>sure[i];
+    int total = 0;
+    while (t--) {
+        for (int i = 0; i < 3; i++) {
+            cin >> sure[i];
         }
-        int sum=0;
-        for(int i=0; i<3;i++){
-            sum+=sure[i];
+        int sum = 0;
+        for (int i = 0; i < 3; i++) {
+            sum += sure[i];
         }
-        if(sum>=2) total+=1;
+        if (sum >= 2) total += 1;
     }
-    cout<<total<<"\n";
+    cout << total << "\n";
     return 0;
 }

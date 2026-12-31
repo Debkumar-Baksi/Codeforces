@@ -17,7 +17,7 @@ int main() {
         for (int i = 0; i < n; i++) {
             if (a[i] > c) break;
 
-            long long use = min(k, c - a[i]); // how many flip-flops we can use
+            long long use = min(k, c - a[i]);  // how many flip-flops we can use
             a[i] += use;
             k -= use;
 

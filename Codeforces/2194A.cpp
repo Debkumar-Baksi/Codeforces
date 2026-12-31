@@ -1,14 +1,14 @@
-#include<bits/stdc++.h>
+#include <bits/stdc++.h>
 using namespace std;
 
-int main(){
+int main() {
     int t;
     cin >> t;
-    while(t--){
+    while (t--) {
         long long n, w;
         cin >> n >> w;
 
-        if(w == 1) {
+        if (w == 1) {
             cout << 0 << "\n";
         } else {
             cout << n - (n / w) << "\n";

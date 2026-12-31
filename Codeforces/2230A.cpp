@@ -14,8 +14,7 @@ int main() {
         ll groups = n / 3;
         ll rem = n % 3;
 
-        ll cost = groups * min(3 * a, b)
-                + min(rem * a, b);
+        ll cost = groups * min(3 * a, b) + min(rem * a, b);
 
         cout << cost << "\n";
     }

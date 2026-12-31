@@ -13,8 +13,7 @@ int main() {
         for (char c : s) {
             if (c == '1' || c == '3') {
                 ones_threes++;
-            }
-            else if (c == '2') {
+            } else if (c == '2') {
                 twos++;
             }
         }
